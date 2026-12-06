@@ -1,4 +1,11 @@
-const removeFromArray = function() {
+const removeFromArray = function(array, n) {
+    for (let i = 0; i < array.length; i++) {
+        if (array[i] === n) {
+            array.splice(i, 1);
+            i--;
+        }
+    }
+    return array;
 };
 
 // Do not edit below this line
